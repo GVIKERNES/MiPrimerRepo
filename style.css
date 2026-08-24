@@ -1,0 +1,45 @@
+header{
+   background-color: #b98282; /* Fondo */
+    color: #fff;              /* Color del texto */
+    font-family: Arial, sans-serif; /* Tipografía */
+    font-size: 26px;          /* Tamaño de letra */
+    line-height:1.2;         /* Espaciado entre líneas */
+    margin: 8px;                /* Quita márgenes por defecto */
+    padding: 8px;  
+
+    font-family: 'Courier New', monospace;  
+text-align: center;  
+text-align: justify;
+    background-image: url('miimagen.jpg');
+background-size: cover;
+background-position: center;
+background: linear-gradient(to right, #c02727, #000);
+}
+body{
+    background-color: #8d6565; /* Fondo */
+    color: #e3e2ee;              /* Color del texto */
+    font-family: Arial, sans-serif; /* Tipografía */
+    font-size: 16px;          /* Tamaño de letra */
+    line-height:1.2;         /* Espaciado entre líneas */
+    margin: 8px;                /* Quita márgenes por defecto */
+    padding: 8px;  
+    text-align: center;
+}
+body h1{
+    color: #e3e2ee;              /* Color del texto */
+    font-family: Arial, sans-serif; /* Tipografía */
+    font-size: 36px;          /* Tamaño de letra */
+    line-height:1.2;         /* Espaciado entre líneas */
+    margin: 8px;                /* Quita márgenes por defecto */
+    padding: 8px;  
+    text-align: center;
+}
+body p{
+    color: #dae2db;              /* Color del texto */
+    font-family: Arial, sans-serif; /* Tipografía */
+    font-size: 30px;          /* Tamaño de letra */
+    line-height:1.2;         /* Espaciado entre líneas */
+    margin: 8px;                /* Quita márgenes por defecto */
+    padding: 8px;  
+    text-align: center;
+}
