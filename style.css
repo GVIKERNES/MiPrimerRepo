@@ -43,3 +43,8 @@ body p{
     padding: 8px;  
     text-align: center;
 }
+main{
+    color: #311d06;
+    font-family: Arial, sans-serif; 
+    font-size: 30px;           
+}
